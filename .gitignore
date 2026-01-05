@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+btk_chrome_auto_bot.log
+
+# Sensitive Data
+*.env
+.env
+config.ini
+credentials.json
+
+# Temporary Files
+*.tmp
+*.temp
+debug_*.html
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Captcha images
+captchas/
+
+# Zip archives
+*.zip
+
+# Chrome Driver
+chromedriver.exe
